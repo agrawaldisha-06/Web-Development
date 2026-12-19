@@ -1,0 +1,1 @@
+alert("Welcome to my first website. I am learning HTML and CSS. I will be adding more content to this website as I learn more. Stay tuned for updates!")
